@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ae9cff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 450px;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.search-box {
+    display: flex;
+    justify-content: space-between;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #ae9cff;
+}
+
+button {
+    width: 25%;
+    background-color: #ae9cff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+button:hover {
+    background-color: #937ce6;
+}
+
+
+.result {
+    margin-top: 2rem;
+    display: none; 
+}
+
+.word-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.word-header h3 {
+    font-size: 2.2rem;
+    color: #1f1f1f;
+}
+
+.sound-btn {
+    background: transparent;
+    color: #ae9cff;
+    font-size: 1.5rem;
+    border: none;
+    cursor: pointer;
+}
+
+.details {
+    display: flex;
+    gap: 10px;
+    color: #93969a;
+    margin: 5px 0 20px 0;
+    font-style: italic;
+}
+
+.word-meaning {
+    color: #575a5e;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.word-example {
+    color: #575a5e;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    border-left: 5px solid #ae9cff;
+    padding-left: 10px;
+    font-style: italic;
+}
+
+
+.error-msg {
+    margin-top: 1rem;
+    text-align: center;
+    color: #ff4d4d;
+    font-weight: 500;
+}
